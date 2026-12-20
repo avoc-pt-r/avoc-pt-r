@@ -1,0 +1,12 @@
+{
+  "name": "avoc-pt-r",
+  "private": true,
+  "scripts": {
+    "css": "tailwindcss -i src/site.css -o assets/css/site.css --minify",
+    "css:watch": "tailwindcss -i src/site.css -o assets/css/site.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

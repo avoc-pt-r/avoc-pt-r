@@ -1,0 +1,5 @@
+title: Brouillon
+lang: fr
+# Overridden in CI with the GitHub Pages base path
+baseurl: ""
+exclude: [src, package.json, package-lock.json, README.md]
